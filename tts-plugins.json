@@ -286,6 +286,17 @@
       "maxCharsPerRequest": 500,
       "supportsSpeedControl": false,
       "estimatedCharsPerSecond": 15
+    },
+    {
+      "id": "mimo-tts",
+      "name": "Xiaomi MiMo TTS",
+      "version": "1.0.0",
+      "description": "Xiaomi MiMo V2.5 speech synthesis (mimo-v2.5-tts) supporting expressiveness, style instructions, and high-quality Chinese and English voices. Requires a MiMo API key.",
+      "author": "LNReader",
+      "url": "mimo-tts.js",
+      "maxCharsPerRequest": 3000,
+      "supportsSpeedControl": false,
+      "estimatedCharsPerSecond": 20
     }
   ]
 }

@@ -294,6 +294,17 @@ Free open-weights multilingual neural speech synthesis powered by MyShell MeloTT
 - **Voices:** 10 voices (American, British, Australian, Indian, Spanish, French, Chinese, Japanese, Korean)
 - **Auth:** None
 
+### Xiaomi MiMo TTS
+
+Xiaomi MiMo V2.5 speech synthesis (`mimo-v2.5-tts`) featuring expressive performance, natural language style instructions, and high-quality Chinese and English voices.
+
+- **File:** `mimo-tts.js`
+- **Max chars:** 3000 per request
+- **Speed control:** No (handled locally by LNReader; style/pacing configurable via style instructions)
+- **Audio format:** MP3 or WAV, 24 kHz
+- **Voices:** Built-in curated stock voices (Bingtang, Moli, Suda, Baihua, Mia, Chloe, Milo, Dean, MiMo Default) + Voice Design model support
+- **Auth:** Requires a Xiaomi MiMo API key (obtain from [mimo.mi.com](https://mimo.mi.com) / [platform.xiaomimimo.com](https://platform.xiaomimimo.com))
+
 ### Fish Audio (Free 44.1kHz)
 
 Free open-weights neural speech synthesis powered by Fish Audio (Fish Speech) via `pineconeT94/Fish-Speech` on CPU. High-fidelity dual-autoregressive architecture delivering studio-quality acoustics.
