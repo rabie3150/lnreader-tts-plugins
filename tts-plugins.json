@@ -297,6 +297,17 @@
       "maxCharsPerRequest": 3000,
       "supportsSpeedControl": false,
       "estimatedCharsPerSecond": 20
+    },
+    {
+      "id": "drama3-tts",
+      "name": "Drama 3 AI Speech (Free)",
+      "version": "1.0.0",
+      "description": "Free Drama 3 expressive narrative speech synthesis with emotion tags ([whispering], [sigh], [laughing], etc.) and 20 character voices. Returns 44.1 kHz MP3 audio.",
+      "author": "LNReader",
+      "url": "drama3-tts.js",
+      "maxCharsPerRequest": 1000,
+      "supportsSpeedControl": false,
+      "estimatedCharsPerSecond": 15
     }
   ]
 }

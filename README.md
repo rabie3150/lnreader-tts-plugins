@@ -317,6 +317,17 @@ Free open-weights neural speech synthesis powered by Fish Audio (Fish Speech) vi
 - **Auth:** None
 
 
+### Drama 3 AI Speech (Free)
+
+Free Drama 3 expressive narrative speech synthesis with inline emotion directing (`[whispering]`, [sigh], [laughing], [giggle], [exhale], [angry, through gritted teeth], `<whisper>...</whisper>`) and 20 character voices.
+
+- **File:** `drama3-tts.js`
+- **Max chars:** 1000 per request
+- **Speed control:** No (handled locally by LNReader)
+- **Audio format:** MP3, 44.1 kHz
+- **Voices:** 20 character voices (14 Male: Adam, Bill, Brian, Callum, Charlie, Chris, Daniel, Eric, George, Harry, Liam, River, Roger, Will; 6 Female: Alice, Jessica, Laura, Lily, Matilda, Sarah)
+- **Auth:** None required (automatically bootstraps anonymous guest session and ephemeral API key; optional custom credentials supported)
+
 ## Adding this repo to LNReader
 
 

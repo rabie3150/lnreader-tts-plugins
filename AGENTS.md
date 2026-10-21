@@ -28,6 +28,7 @@ There is **no application code, no build system, and no dependency manifest** (n
 | `tiktok-tts.js` | `tiktok-tts` | 1.0.0 | Free TikTok TTS via lazypy.ro, MP3 24 kHz, 110+ character & multilingual voices, 300 chars/request |
 | `soundoftext-tts.js` | `soundoftext-tts` | 1.0.0 | Free Google Translate TTS via api.soundoftext.com, MP3 24 kHz, 60+ language accents, 100 chars/request |
 | `mimo-tts.js` | `mimo-tts` | 1.0.0 | Xiaomi MiMo V2.5 TTS, requires API key, 24 kHz MP3/WAV, style & emotion control, 3000 chars/request |
+| `drama3-tts.js` | `drama3-tts` | 1.0.0 | Free Drama 3 expressive narrative TTS with emotion tags, 20 voices, MP3 44.1 kHz |
 
 ## Runtime architecture
 
