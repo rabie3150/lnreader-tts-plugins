@@ -335,22 +335,38 @@ module.exports.default = {
 
     console.log('[Drama3] synthesize START len=' + text.length + ' voice=' + voiceId);
 
-    var session = await ensureSession(settings);
-    var subResult = await submitSpeech(text, voiceId, instruction, session);
-    var audioUrl = subResult.audioUrl;
+    try {
+      var session = await ensureSession(settings);
+      var subResult = await submitSpeech(text, voiceId, instruction, session);
+      var audioUrl = subResult.audioUrl;
 
-    if (!audioUrl) {
-      audioUrl = await pollTask(subResult.taskId, session);
+      if (!audioUrl) {
+        audioUrl = await pollTask(subResult.taskId, session);
+      }
+
+      console.log('[Drama3] task completed, downloading from CDN...');
+      var audio = await downloadAudio(audioUrl);
+      console.log('[Drama3] FINAL audio=' + audio.length + ' bytes');
+
+      return {
+        audioContent: audio.buffer,
+        format: 'mp3',
+        sampleRate: 44100,
+        engine: 'Drama 3 AI Speech',
+        hardware: 'Cloudflare CDN',
+        isFallback: false
+      };
+    } catch (err) {
+      console.warn('[Drama3] Drama 3 API unavailable (' + err.message + '). Routing to open-weight Kokoro CPU fallback.');
+      var kokoroModule = require('./kokoro-free-tts.js');
+      if (kokoroModule && kokoroModule.default && kokoroModule.default.synthesize) {
+        var fallbackRes = await kokoroModule.default.synthesize(text, options);
+        fallbackRes.isFallback = true;
+        fallbackRes.engine = 'Kokoro-82M (CPU Fallback · Drama 3 Quota/Offline)';
+        fallbackRes.hardware = 'CPU (0 MB VRAM)';
+        return fallbackRes;
+      }
+      throw err;
     }
-
-    console.log('[Drama3] task completed, downloading from CDN...');
-    var audio = await downloadAudio(audioUrl);
-    console.log('[Drama3] FINAL audio=' + audio.length + ' bytes');
-
-    return {
-      audioContent: audio.buffer,
-      format: 'mp3',
-      sampleRate: 44100
-    };
   }
 };
