@@ -308,6 +308,17 @@
       "maxCharsPerRequest": 1000,
       "supportsSpeedControl": false,
       "estimatedCharsPerSecond": 15
+    },
+    {
+      "id": "assemblyai-free-tts",
+      "name": "AssemblyAI TTS (Free)",
+      "version": "1.0.0",
+      "description": "Free neural speech synthesis via AssemblyAI website demo. Features 15 expressive voices across 6 languages. Returns 24 kHz WAV.",
+      "author": "LNReader",
+      "url": "assemblyai-free-tts.js",
+      "maxCharsPerRequest": 500,
+      "supportsSpeedControl": false,
+      "estimatedCharsPerSecond": 18
     }
   ]
 }

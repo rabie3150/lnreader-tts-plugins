@@ -328,6 +328,17 @@ Free Drama 3 expressive narrative speech synthesis with inline emotion directing
 - **Voices:** 20 character voices (14 Male: Adam, Bill, Brian, Callum, Charlie, Chris, Daniel, Eric, George, Harry, Liam, River, Roger, Will; 6 Female: Alice, Jessica, Laura, Lily, Matilda, Sarah)
 - **Auth:** None required (automatically bootstraps anonymous guest session and ephemeral API key; optional custom credentials supported)
 
+### AssemblyAI TTS (Free)
+
+Free neural speech synthesis powered by AssemblyAI's website demonstration endpoint. Features 15 expressive voices across 6 languages (English, Spanish, German, French, Italian, Portuguese).
+
+- **File:** `assemblyai-free-tts.js`
+- **Max chars:** 500 per request
+- **Speed control:** No (handled locally by LNReader)
+- **Audio format:** WAV, 24 kHz
+- **Voices:** 15 natural voices (Kyla, Steven, Aaliyah, Aaron, Abby, Audrey, Carrie, Ernest, Ewald, Malvina, Aurelius, Donatien, Abdallah, Amerigo, Nelson)
+- **Auth:** None required
+
 ## Adding this repo to LNReader
 
 
